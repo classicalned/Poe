@@ -1,0 +1,133 @@
+{
+  "game": "Eliminating the Impossible: The Raven Chronicles",
+  "case": 2,
+  "title": "In Pace Requiescat",
+  "steps": [
+    {
+      "number": 1,
+      "location": "Where to start...",
+      "hints": [
+        "Someone's finally awake.",
+        "Where is Mortimer?",
+        "Add St. Arthelais to your map. Ask for him at the front desk and in the recovery ward."
+      ]
+    },
+    {
+      "number": 2,
+      "location": "Mortimer Geier",
+      "hints": [
+        "How's he doing?",
+        "What could possibly have happened?",
+        "Ask him what happened. Ask about the surgery."
+      ]
+    },
+    {
+      "number": 3,
+      "location": "Outpatient",
+      "hints": [
+        "What goes on here?",
+        "A May-December relationship?",
+        "Ask about Mortimer Geier. She will tell you about his wife picking him up. You should go meet her."
+      ]
+    },
+    {
+      "number": 4,
+      "location": "The Geier residence",
+      "hints": [
+        "This can't be right.",
+        "Does she look like a gold digger?",
+        "Ask about the person who picked him up. She will describe what the woman was wearing."
+      ]
+    },
+    {
+      "number": 5,
+      "location": "Finding the uniform",
+      "hints": [
+        "Is uniform the right word? And where would you find such a thing?",
+        "One of these things is not like the other... online.",
+        "Look up nurse in X-PLORE. Notice that the Perverse Imp is listed. Travel there."
+      ]
+    },
+    {
+      "number": 6,
+      "location": "The Perverse Imp",
+      "hints": [
+        "A costume?",
+        "You just gotta be honest with her.",
+        "Ask Marie if she has sold a costume. She will ask if it's about a case. Say yes."
+      ]
+    },
+    {
+      "number": 7,
+      "location": "Marie's information",
+      "hints": [
+        "What did they leave?",
+        "Yes... but specifically, what did they leave?",
+        "Mention the Amontillado, then say yes when she offers help. She mentions three people and gives a description. She also mentions two people in town worth talking to: Damian Hunter and her partner Chris."
+      ]
+    },
+    {
+      "number": 8,
+      "location": "The Purple Curtain, Part I",
+      "hints": [
+        "Yes, but what does she look like?",
+        "Marie was fairly specific.",
+        "Tell him you are looking for a woman with red hair and green eyes. He will do some digging and ask you to return later."
+      ]
+    },
+    {
+      "number": 9,
+      "location": "The Purple Curtain, Part II",
+      "hints": [
+        "Why are you still here?",
+        "Leave... and then come back.",
+        "You have to leave and then come back. When you return, reply to him. He gives you the name Bonnie Abbott and a suggestion about where to look for her."
+      ]
+    },
+    {
+      "number": 10,
+      "location": "Bonnie Abbott",
+      "hints": [
+        "Damian mentioned something about a different club...",
+        "Ask around about Bonnie... by name.",
+        "Search for clubs in the Police Database. Two of them can be visited, but only Flirt and Flutter has heard of her. Vivienne will give you her photo."
+      ]
+    },
+    {
+      "number": 11,
+      "location": "Volumes of Forgotten Lore",
+      "hints": [
+        "The man knows a lot. Ask him.",
+        "What is this case all about?",
+        "Ask about Amontillado. Chris will give you a breakdown of the plot and mention two plot points."
+      ]
+    },
+    {
+      "number": 12,
+      "location": "Amontillado",
+      "hints": [
+        "He mentioned two things relevant to the cask.",
+        "Fortunato's and a wall were mentioned.",
+        "Ask Chris about the wall. He will mention needing supplies. Check the two places in town that might carry them."
+      ]
+    },
+    {
+      "number": 13,
+      "location": "The Oblong Box",
+      "hints": [
+        "Has he sold anything to anyone we may know?",
+        "A picture is worth a thousand words.",
+        "Show Rusty the photo of Bonnie by clicking on it in your inventory. He'll give you an invoice."
+      ]
+    },
+    {
+      "number": 14,
+      "location": "Final address",
+      "hints": [
+        "Where did you see an address?",
+        "Where do you look up an address?",
+        "The invoice says 187 Lustau Ln. Enter that into the Police Database. Navigate there on the map. Click where you think you should be walking, and it will take you to the end of the case."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "game": "Eliminating the Impossible: The Raven Chronicles",
+  "case": 3,
+  "title": "Life in Death",
+  "steps": [
+    {
+      "number": 1,
+      "location": "Where to start",
+      "hints": [
+        "Someone should be feeling better by now.",
+        "The Chief mentioned Eric Polipo's recovery.",
+        "Go to St. Arthelais Memorial Hospital and ask about Eric Polipo. You will learn that he has been discharged."
+      ]
+    },
+    {
+      "number": 2,
+      "location": "The Polipo residence",
+      "hints": [
+        "Eric's wife might know where he is.",
+        "Cheryl doesn't seem particularly happy about where Eric has gone. Who is she referring to?",
+        "Ask Cheryl where Eric is. She mentions the actress who played Trinity in The Matrix at the Allantown Community Theater."
+      ]
+    },
+    {
+      "number": 3,
+      "location": "Finding the actress",
+      "hints": [
+        "Who played Trinity?",
+        "The theater may have information about its previous productions online.",
+        "Find the Allantown Community Theater website through X-PLORE. Look up the cast of The Matrix. Trinity was played by Poppy LaFleur. Search for Poppy in the Police Database and travel to her apartment."
+      ]
+    },
+    {
+      "number": 4,
+      "location": "Eric Polipo",
+      "hints": [
+        "Eric wanted to speak to you for a reason.",
+        "Has anything unusual happened since his rescue?",
+        "Ask Eric why he wanted to see you. Accept his offer of the note he received in his discharge papers. Examine both sides of it."
+      ]
+    },
+    {
+      "number": 5,
+      "location": "The note",
+      "hints": [
+        "That's not an ordinary piece of paper.",
+        "What is the original purpose of the document?",
+        "It is a postal claim slip. Go to the post office and present it to the postal worker by clicking it in your inventory. Collect the package."
+      ]
+    },
+    {
+      "number": 6,
+      "location": "The markings",
+      "hints": [
+        "That doesn't look like part of the painting.",
+        "Where might someone be able to analyze the substance?",
+        "Examine both sides of the painting at your desk. Go to the Sciences Department at Allantown University. Carry Painting 1 in your inventory and show it to Ryan Busby so he can take a sample. He also recognizes the artist."
+      ]
+    },
+    {
+      "number": 7,
+      "location": "Identifying the painting",
+      "hints": [
+        "Ryan isn't an art expert.",
+        "You are already at a university. What other departments might be useful?",
+        "Go to the Fine Arts Department and show Professor Lauren Fisher the painting. Ask about its title."
+      ]
+    },
+    {
+      "number": 8,
+      "location": "Sphinx",
+      "hints": [
+        "Does that name sound familiar?",
+        "Perhaps the title has a local connection.",
+        "Search for Sphinx Automotive in the Police Database. Travel there and show Rudy the painting. Accept his offer of the calendar."
+      ]
+    },
+    {
+      "number": 9,
+      "location": "The calendar",
+      "hints": [
+        "Why would someone distribute a calendar with that particular painting?",
+        "One date seems particularly important.",
+        "Examine the circled date. Look up the chili cook-off on the Allantown city website. The event takes place at the fire department."
+      ]
+    },
+    {
+      "number": 10,
+      "location": "The fire department",
+      "hints": [
+        "Someone might have left something for you.",
+        "Look carefully around the exterior of the building.",
+        "Click the tube near the bottom of the scene to collect Painting 2."
+      ]
+    },
+    {
+      "number": 11,
+      "location": "The second painting",
+      "hints": [
+        "That's a rather famous building.",
+        "What is the building called? Does anything in Allantown share its name?",
+        "The painting depicts the Roman Colosseum. Search for Colosseum Cinema and travel there."
+      ]
+    },
+    {
+      "number": 12,
+      "location": "At the movies",
+      "hints": [
+        "Which movie sounds particularly appropriate?",
+        "You're investigating a crime, aren't you?",
+        "Accept the offer to buy a ticket. Tell the ticket seller you want to see A Crime in Progress. Confirm your selection and watch the film."
+      ]
+    },
+    {
+      "number": 13,
+      "location": "What did you just watch?",
+      "hints": [
+        "Those images were probably chosen for a reason.",
+        "Perhaps someone else noticed something in the movie.",
+        "Leave the cinema. Marie will contact you and ask you to visit her at the Perverse Imp. Discuss the movie with her."
+      ]
+    },
+    {
+      "number": 14,
+      "location": "Decoding the film",
+      "hints": [
+        "Think about sounds rather than the meaning of the images.",
+        "A hissing snake, an Egyptian god and a falling tree.",
+        "Hiss + Ra + Fell = Israfel. The film is directing you to the Temple of Israfel."
+      ]
+    },
+    {
+      "number": 15,
+      "location": "Identifying the third painting",
+      "hints": [
+        "By now, you know someone who can identify paintings.",
+        "Find out its title and whether it has any connection to Poe.",
+        "Show Lauren Fisher Painting 3. She identifies it as Kandinsky's The Imp of the Perverse. Travel to the Perverse Imp."
+      ]
+    },
+    {
+      "number": 16,
+      "location": "The Perverse Imp",
+      "hints": [
+        "Marie seems to know quite a bit about art herself.",
+        "What does she think of the painting's identification?",
+        "Show Marie Painting 3 and mention the art historian. Marie identifies it as Against the Darkness. Ask about the winged skull and its significance."
+      ]
+    },
+    {
+      "number": 17,
+      "location": "The winged skull",
+      "hints": [
+        "Where would you normally encounter that kind of imagery?",
+        "Marie mentioned old gravestones.",
+        "Go to Allantown Cemetery and ask Clarence about a skull with wings. Accept his offer to show you the grave."
+      ]
+    },
+    {
+      "number": 18,
+      "location": "The art historian's mistake",
+      "hints": [
+        "Someone owes you an explanation.",
+        "Why did two people give you different titles for the same painting?",
+        "Return to Lauren Fisher and confront her about the incorrect identification of Painting 3. Then show her Painting 4."
+      ]
+    },
+    {
+      "number": 19,
+      "location": "Abstract art",
+      "hints": [
+        "What shapes can you make out?",
+        "It looks like something is jumping.",
+        "The painting depicts a leaping frog. Think of Poe's Hop-Frog. Search for Hop-Frog Elementary in the Police Database."
+      ]
+    },
+    {
+      "number": 20,
+      "location": "Hop-Frog Elementary",
+      "hints": [
+        "Perhaps someone here recognizes the picture.",
+        "Show the painting to the person you're interviewing.",
+        "Present Painting 4. Ask about the envelope that was delivered and accept the offer to see the activity sheet."
+      ]
+    },
+    {
+      "number": 21,
+      "location": "The activity sheet",
+      "hints": [
+        "Surely you did these as a child.",
+        "Connect the numbered dots. What does the resulting image represent?",
+        "Choose either Print worksheet (PDF) or Solve online. Connect the dots in numerical order, joining the last dot back to dot 1. The resulting image depicts the scales of justice. Travel to Allantown Courthouse."
+      ]
+    },
+    {
+      "number": 22,
+      "location": "The pendulum",
+      "hints": [
+        "Look at the object itself, not just its shadow.",
+        "What would someone use a small pendulum like that for?",
+        "It is a divination pendulum. Search for a business that sells metaphysical or occult supplies. Go to Horror Haunted."
+      ]
+    },
+    {
+      "number": 23,
+      "location": "Horror Haunted",
+      "hints": [
+        "Ask about the object in the painting.",
+        "Something seems to have happened to the shop's website.",
+        "Ask Marissa about pendulums. She tells you that the website has been hacked. Visit Horror Haunted's website through X-PLORE."
+      ]
+    },
+    {
+      "number": 24,
+      "location": "The poem",
+      "hints": [
+        "Is the poem describing something Poe wrote or something Poe did?",
+        "Research Edgar Allan Poe's connection to Allantown and its history. Marie may also know something about it.",
+        "The poem refers to Poe's visit to Allantown and the rather embarrassing incident commemorated by the town. The bronze figure mentioned in the poem is his monument at Edgar Allan Poe Memorial Park."
+      ]
+    },
+    {
+      "number": 25,
+      "location": "The final painting",
+      "hints": [
+        "What kind of flowers are those?",
+        "Find out what the flowers represent.",
+        "Show Lauren Fisher Painting 6. Ask about its title and meaning. She identifies it as Van Gogh's Purple Hyacinth and directs you to the A Pocket Full of Poe-sy website."
+      ]
+    },
+    {
+      "number": 26,
+      "location": "Flower symbolism",
+      "hints": [
+        "Flowers can convey messages.",
+        "What emotions are associated with purple hyacinths?",
+        "Look up purple hyacinths on the florist's website. They represent sorrow and regret. This points toward Surcease of Sorrow."
+      ]
+    },
+    {
+      "number": 27,
+      "location": "Surcease of Sorrow",
+      "hints": [
+        "Something isn't quite right.",
+        "Are you certain you know what those flowers are?",
+        "Show Ernest the painting and tell him they are purple hyacinths. He disagrees with the identification. Ask who might be able to identify them correctly."
+      ]
+    },
+    {
+      "number": 28,
+      "location": "A Pocket Full of Poe-sy",
+      "hints": [
+        "Who would know more about flowers than an art historian?",
+        "Let the florist examine the flowers.",
+        "Visit A Pocket Full of Poe-sy and show Flora Painting 6. Ask what kind of flowers they are. She identifies them as purple stock."
+      ]
+    },
+    {
+      "number": 29,
+      "location": "Lauren Fisher",
+      "hints": [
+        "Once could be a mistake. Twice?",
+        "Perhaps you should speak with your art expert again.",
+        "Return to the Fine Arts Department. Ask the student about Professor Fisher. She has abruptly left and cannot be reached."
+      ]
+    },
+    {
+      "number": 30,
+      "location": "Purple stock",
+      "hints": [
+        "We've been through this before. Think about the name.",
+        "Forget the flower's symbolism for a moment. Does its name remind you of a local business?",
+        "Go to Stock and Store. Ask whether anything unusual has been found or left there. Accept the clerk’s offer of the unusual coin."
+      ]
+    },
+    {
+      "number": 31,
+      "location": "The paintings",
+      "hints": [
+        "You've spent a lot of time looking at the fronts of those paintings.",
+        "What if the markings on the backs are all part of something larger?",
+        "Place copies of all six paintings on your whiteboard. Turn them over, rotate them, resize them and arrange them so that the blood markings form a single image."
+      ]
+    },
+    {
+      "number": 32,
+      "location": "The completed image",
+      "hints": [
+        "Haven't you seen that somewhere before?",
+        "A lyre surrounded by a laurel wreath. Think about the places you've visited.",
+        "The assembled image is the symbol of the Temple of Israfel. Return to the temple with the unusual coin in your inventory."
+      ]
+    },
+    {
+      "number": 33,
+      "location": "Inside the temple",
+      "hints": [
+        "You haven't explored the inside yet.",
+        "Something about one of the doors is unusual.",
+        "Click the temple's main entrance. Inside, examine the stone door on the right."
+      ]
+    },
+    {
+      "number": 34,
+      "location": "The unusual coin",
+      "hints": [
+        "Not everything that looks like money is money.",
+        "Does the circular recess look familiar?",
+        "Click the unusual coin in your inventory while examining the stone door. This unlocks the concealed room. Click the opened door to enter, then select Call it In."
+      ]
+    },
+    {
+      "number": 35,
+      "location": "The Chief",
+      "hints": [
+        "You should probably follow his instructions.",
+        "Finish collecting your information and clear your inventory.",
+        "Ask the Chief any remaining questions. Return to your desk and put everything you're carrying into the Evidence Locker, including the coin."
+      ]
+    },
+    {
+      "number": 36,
+      "location": "The abandoned biscuit factory",
+      "hints": [
+        "Find a way inside.",
+        "Examine the entrance and then the office window.",
+        "Enter the factory and look through the office window. Once you have discovered what is inside, click End Case 3."
+      ]
+    }
+  ]
+}
